@@ -1,1 +1,8 @@
-# Repository-name-my-first-project-Description-Learning-GitHub-public-
+# My First GitHub Repository
+
+Hello, I'm learning GitHub.
+
+## Skills
+- Networking
+- Windows Troubleshooting
+- Learning GitHub
